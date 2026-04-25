@@ -37,25 +37,24 @@ Durante a execução deste laboratório, pude solidificar os seguintes conceitos
 
 ## 📸 Demonstrações e Exemplos de Uso
 
-Abaixo estão alguns exemplos das interações realizadas (você pode adicionar os prints na pasta `/images` e referenciá-los aqui):
+Abaixo estão as capturas de tela demonstrando os testes realizados, onde é possível visualizar tanto os prompts enviados quanto as respostas geradas pelas ferramentas de IA:
 
-> **Exemplo 1: Testando Filtros de Conteúdo**
-> * **Prompt:** [Insira aqui o prompt testado]
-> * **Resultado esperado:** O sistema bloqueou a geração devido à configuração de segurança.
-> * ![Filtro de Conteúdo](./images/filtro-conteudo.png) *(Substitua pela sua imagem real)*
+### Testes e Validações Realizadas
 
-> **Exemplo 2: Geração de Conteúdo Criativo**
-> * **Prompt:** "Crie um roteiro de 3 minutos para um vídeo sobre a importância da IA Responsável."
-> * **Resultado:** O Copilot gerou um roteiro estruturado com introdução, desenvolvimento e conclusão, facilitando a gravação imediata.
+![Teste 1](./images/Screenshot_574.png)
+
+![Teste 2](./images/Screenshot_575.png)
+
+![Teste 3](./images/Screenshot_576.png)
+
+![Teste 4](./images/Screenshot_577.png)
 
 ---
 
 ## 🗂️ Estrutura do Repositório
 
 - `README.md`: Documentação principal do projeto.
-- `/inputs`: *(Opcional)* Arquivos de texto ou prompts iniciais utilizados.
-- `/outputs`: *(Opcional)* Resultados gerados pela IA salvos para referência.
-- `/images`: Capturas de tela demonstrando o uso das ferramentas e a ação dos filtros.
+- `/images`: Capturas de tela contendo os prompts e as respostas (outputs) demonstrando o uso das ferramentas e a ação dos filtros.
 
 ---
 
