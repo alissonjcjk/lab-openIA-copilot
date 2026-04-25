@@ -60,7 +60,6 @@ Abaixo estão as capturas de tela demonstrando os testes realizados, onde é pos
 
 ## 👨‍💻 Autor
 
-Desenvolvido com dedicação por **[Seu Nome/Usuário]**.
-Conecte-se comigo no [LinkedIn](https://linkedin.com/in/seulinkedin) ou veja meus outros projetos aqui no GitHub!
+Desenvolvido com dedicação por **Alisson da Silva Bernadino**.
 
 ⭐️ *Se este repositório foi útil para você, considere deixar uma estrela!*
